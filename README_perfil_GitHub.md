@@ -20,6 +20,3 @@ Desarrollador Web Full Stack en formación, actualmente a cargo del sitio web y 
 | [Ypenza](https://www.ypenza.com) | Sitio corporativo y e-commerce en producción | WooCommerce, HTML, CSS, JS |
 | [Wuf & Munch](https://wufandmunch.com) | Tienda en línea de snacks para mascotas | Shopify, HTML, CSS, JS |
 | [Eventos Neverland](https://danielevolve.github.io/eventos-neverland) | Sitio web para empresa de fiestas infantiles | HTML, CSS, JS, Bootstrap |
-
----
-> 💡 Cómo instalar: crea un repositorio con tu mismo nombre de usuario (`DanielEvolve/DanielEvolve`), márcalo como público, y sube este archivo como `README.md` en la raíz. GitHub lo mostrará automáticamente arriba de tus repos.
